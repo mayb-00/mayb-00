@@ -1,6 +1,6 @@
 <div align="center">
 
-# 程涵 · Han Cheng
+# 程涵 · Mayb
 
 **AI 应用开发 · Windows 工具 · 应用安全**
 
@@ -9,15 +9,13 @@
 
 </div>
 
-我用 C# 开发 Windows 桌面工具，也参与 Python 后端的安全与隐私工作。我尤其关心用户点击「退出」或「删除」之后发生的事：**退出应用后，还有哪些进程在运行？删除对话后，AI 还记得什么？**
+学习并使用 C# 开发 Windows 桌面工具，参与 Python 后端的安全与隐私工作。
 
-这两个问题分别是我独立开发「后台透明管家」和参与「群学致知」时关注的重点。
 
 <details>
 <summary><b>English profile</b></summary>
 
-I study cybersecurity at Wuhan University (Class of 2029). I build Windows utilities in C# and work on security and privacy in Python backends. Two questions have shaped my recent work: what keeps running after you quit an app, and what does an AI assistant remember after you delete a conversation?
-
+I study cybersecurity at Wuhan University (Class of 2029). I build Windows utilities in C# and work on security and privacy in Python backends. 
 #### Selected work
 
 **[Background Transparent Manager](https://github.com/mayb-00/Background-Transparent-Manager)** · Independent project · C# / .NET 10 / WinForms
